@@ -8,7 +8,6 @@
     "description": "Stops malformed or flooding network traffic from crashing or freezing the host.",
     "idPrefix": "com.github.lethalcompanymodding",
     "modAuthor": "LethalCompanyModding Contributors",
-    "copyrightHolder": "LethalCompanyModding Contributors",
     "repositoryUrl": "https://github.com/LethalCompanyModding/LobbyGuard",
     "team": "LethalCompanyModding"
   },
